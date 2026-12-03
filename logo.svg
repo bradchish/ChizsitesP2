@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 130" width="620" height="130" role="img" aria-labelledby="t">
+  <title id="t">chizsites</title>
+  <defs>
+    <linearGradient id="electric" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="602" y2="0">
+      <stop offset="0" stop-color="#0A5CFF"/>
+      <stop offset="1" stop-color="#00B8FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- "chiz" in navy -->
+  <g fill="none" stroke="#0A1F4D" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M61.4 64 A28 28 0 1 0 61.4 100"/>
+    <path d="M100 14 V110 M100 80 A26 26 0 0 1 152 80 V110"/>
+    <path d="M190 54 V110"/>
+    <path d="M226 54 H274 L226 110 H274"/>
+  </g>
+  <circle cx="190" cy="24" r="10.5" fill="#0A84FF"/>
+
+  <!-- "sites" in electric blue -->
+  <g fill="none" stroke="url(#electric)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M337 59 A17 14 0 1 0 324 82 A17 14 0 1 1 311 105"/>
+    <path d="M372 54 V110"/>
+    <path d="M420 30 V92 Q420 110 442 110 M402 54 H444"/>
+    <path d="M472 82 H528 A28 28 0 1 0 521.4 100"/>
+    <path d="M589 59 A17 14 0 1 0 576 82 A17 14 0 1 1 563 105"/>
+  </g>
+  <circle cx="372" cy="24" r="10.5" fill="#0A84FF"/>
+</svg>

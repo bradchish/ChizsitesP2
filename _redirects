@@ -1,0 +1,3 @@
+# Keep the project files private-looking (not linked, just tidy)
+/netlify/*      /404.html   404!
+/netlify.toml   /404.html   404!
